@@ -3,6 +3,9 @@
 Requires LibreOffice (soffice) to be installed.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import logging
 import shutil
